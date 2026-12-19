@@ -26,7 +26,7 @@ const (
 func Manifest() sdk.Manifest {
 	return sdk.Manifest{
 		Key:           PluginKey,
-		DisplayName:   "Sentry 线上异常与告警协同",
+		DisplayName:   "Sentry",
 		Category:      "monitoring",
 		CategoryLabel: "监控与告警",
 		Description:   "同时兼容 Sentry Cloud (sentry.io) 与企业自建 Self-Hosted Sentry。提供降噪自动转单（1 Issue = 1 卡片，回归自动唤醒）、抽屉内脱敏堆栈与 Breadcrumbs 诊断、3 条不死锁放量门禁、AI 上下文自动堆栈注入与分权 MCP 工具。",
